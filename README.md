@@ -1,0 +1,2 @@
+# trafikceza-.py
+trafik cezası
